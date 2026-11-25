@@ -1,0 +1,12 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Debug",
+      "Microsoft.AspNetCore": "Information",
+      "Microsoft.EntityFrameworkCore": "Information"
+    }
+  },
+  "ConnectionStrings": {
+    "TaskFlowDb": "Server=LAP-VRS-141;Database=TaskFlowDb;User Id=sa;Password=YOUR_SQL_PASSWORD_HERE;TrustServerCertificate=True;Encrypt=True;"
+  }
+}
