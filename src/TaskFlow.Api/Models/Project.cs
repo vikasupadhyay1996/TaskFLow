@@ -100,11 +100,16 @@ public class Project
         return Result.Success();
     }
 
+    public void SetStatus(ProjectStatus status)
+    {
+        Status = status;
+        IsArchived = status == ProjectStatus.Archived;
+        UpdatedAtUtc = DateTimeOffset.UtcNow;
+    }
+
     public void Archive()
     {
-        IsArchived = true;
-        Status = ProjectStatus.Archived;
-        UpdatedAtUtc = DateTimeOffset.UtcNow;
+        SetStatus(ProjectStatus.Archived);
     }
 
     private static void ValidateDateRange(DateTimeOffset? startDate, DateTimeOffset? endDate)

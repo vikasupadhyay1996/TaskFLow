@@ -517,8 +517,8 @@ When completing each day, update this progress tracker:
 | 4 | Scaffold & Health Endpoints | ✅ Done | [x] | [x] | [x] |
 | 5 | SQL Server & EF Core 10 | ✅ Done | [x] | [x] | [x] |
 | 6 | Project Creation & Retrieval | ✅ Done | [x] | [x] | [x] |
-| 7 | Project Updates & Membership | ⬜ Pending | [ ] | [ ] | [ ] |
-| 8 | Project Module Tests & Review | ⬜ Pending | [ ] | [ ] | [ ] |
+| 7 | Project Updates & Membership | ✅ Done | [x] | [x] | [x] |
+| 8 | Project Module Tests & Review | ✅ Done | [x] | [x] | [x] |
 | 9 | Task Schema & Relationships | ⬜ Pending | [ ] | [ ] | [ ] |
 | 10 | Create & Detail Tasks | ⬜ Pending | [ ] | [ ] | [ ] |
 | 11 | Subtasks & Hierarchy Cycles | ⬜ Pending | [ ] | [ ] | [ ] |
